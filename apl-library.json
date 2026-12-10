@@ -3,7 +3,7 @@
  "package": "ShExJSG",
  "version": "1.0.0",
  "title": "مكتبة shexjsg للغة APL",
- "description": "مكتبة ShExJSG للغة APL. كلمات عربية للغة APL تلف حزمة ShExJSG.",
+ "description": "تمثيل مخططات ShEx للبيانات بأسماء عربية: الشجرة والمحلّل.",
  "entry": "shexjsg_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
